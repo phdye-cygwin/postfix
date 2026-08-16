@@ -1,0 +1,12 @@
+Postfix is Copyright (c) Wietse Venema and IBM Corporation, dual-licensed
+under the IBM Public License 1.0 and the Eclipse Public License 2.0 (see
+LICENSE and TLS_LICENSE, both verbatim upstream files).
+
+The Cygwin port in postfix-3.5.8-1-cygwinport.patch originates as the
+2.11.9-1 Cygwin port by Christian Franke, forward-ported to 3.5.8 by
+Philip Dye. As a derivative work of the Postfix source, it is offered
+under the same license terms as the source it patches (IPL 1.0 / EPL 2.0,
+recipient's choice), consistent with upstream's own terms.
+
+This repository is maintained as part of the cyg-rhel-8.10 project:
+https://github.com/phdye-cygwin/cyg-rhel-8.10
